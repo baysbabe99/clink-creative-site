@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clink Creative — Small Studio. Big Heart. Loud Clink.</title>
+
+<!-- ======== SEO ======== -->
+<meta name="description" content="Clink Creative is a husband-and-wife app studio building tools for neurodivergent brains, busy families, and anyone the big apps forgot. Small studio. Big heart. Loud clink.">
+<meta name="author" content="Mary &amp; Lee">
+<meta name="theme-color" content="#6B2FA0">
+<link rel="canonical" href="https://clinkcreative.studio">
+
+<!-- ======== OPEN GRAPH ======== -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://clinkcreative.studio">
+<meta property="og:title" content="Clink Creative — Small Studio. Big Heart. Loud Clink.">
+<meta property="og:description" content="A husband-and-wife app studio building tools for neurodivergent brains, busy families, and anyone the big apps forgot.">
+<meta property="og:site_name" content="Clink Creative">
+
+<!-- ======== TWITTER CARD ======== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clink Creative — Small Studio. Big Heart. Loud Clink.">
+<meta name="twitter:description" content="A husband-and-wife app studio building tools for neurodivergent brains, busy families, and anyone the big apps forgot.">
+
+<!-- ======== FAVICON (inline SVG: clinking glasses) ======== -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A5%82%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   CLINK CREATIVE — clinkcreative.studio
+   Purple · Silver · Teal
+   ============================================ */
+
+:root {
+  --purple: #6B2FA0;
+  --purple-dark: #4A1D6E;
+  --purple-light: #9B6FC7;
+  --purple-glow: #8B4FCF;
+  --teal: #148078;
+  --teal-dark: #0D7A73;
+  --teal-light: #5EC4BD;
+  --teal-glow: #2DBDB4;
+  --silver: #C4C9D2;
+  --silver-light: #E8EBF0;
+  --silver-dark: #8E95A2;
+  --cream: #FAF8F5;
+  --charcoal: #2D2B37;
+  --charcoal-light: #3E3B4D;
+  --white: #FFFFFF;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* ---- SKIP NAVIGATION ---- */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.8rem 1.5rem;
+  background: var(--teal-dark);
+  color: var(--white);
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 0 0 8px 8px;
+  transition: top 0.2s;
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: 3px solid var(--teal-light);
+  outline-offset: 2px;
+}
+
+/* ---- FOCUS STYLES ---- */
+:focus-visible {
+  outline: 3px solid var(--teal-light);
+  outline-offset: 3px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--teal-light);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.bg-dark :focus-visible,
+.hero :focus-visible,
+nav :focus-visible {
+  outline-color: var(--teal-light);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  color: var(--charcoal);
+  background: var(--cream);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, .nav-brand, .tagline {
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* ---- NAVIGATION ---- */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(45, 43, 55, 0.95);
+  backdrop-filter: blur(12px);
+  padding: 0.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--teal);
+}
+
+.nav-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-brand .clink-icon {
+  font-size: 1.6rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.8rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--silver-light);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.nav-links a:hover {
+  color: var(--teal-light);
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: var(--white);
+  margin: 5px 0;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+/* ---- HERO SECTION ---- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  background: linear-gradient(135deg, var(--purple-dark) 0%, var(--charcoal) 40%, var(--teal-dark) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(ellipse at 30% 50%, rgba(107, 47, 160, 0.15) 0%, transparent 50%),
+              radial-gradient(ellipse at 70% 50%, rgba(26, 158, 150, 0.15) 0%, transparent 50%);
+  animation: heroGlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes heroGlow {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-5%, 5%) scale(1.1); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.hero-glasses {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  animation: clinkGlasses 3s ease-in-out infinite;
+}
+
+@keyframes clinkGlasses {
+  0%, 100% { transform: translateY(0); }
+  15% { transform: translateY(-8px); }
+  30% { transform: translateY(0); }
+}
+
+.glass-left {
+  display: inline-block;
+  animation: tiltLeft 3s ease-in-out infinite;
+}
+
+.glass-right {
+  display: inline-block;
+  animation: tiltRight 3s ease-in-out infinite;
+}
+
+@keyframes tiltLeft {
+  0%, 100% { transform: rotate(0deg) translateX(0); }
+  20% { transform: rotate(15deg) translateX(8px); }
+  40% { transform: rotate(0deg) translateX(0); }
+}
+
+@keyframes tiltRight {
+  0%, 100% { transform: rotate(0deg) translateX(0); }
+  20% { transform: rotate(-15deg) translateX(-8px); }
+  40% { transform: rotate(0deg) translateX(0); }
+}
+
+.clink-sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--silver-light);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hero h1 {
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  letter-spacing: -1px;
+}
+
+.hero h1 .accent-purple { color: var(--purple-light); }
+.hero h1 .accent-teal { color: var(--teal-light); }
+
+.tagline {
+  font-size: 1.6rem;
+  color: var(--silver);
+  font-weight: 500;
+  margin-bottom: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--silver);
+  max-width: 550px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.7;
+}
+
+.hero-cta {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 50px;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 20px rgba(26, 158, 150, 0.3);
+}
+
+.hero-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 30px rgba(26, 158, 150, 0.5);
+}
+
+/* ---- SCROLL INDICATOR ---- */
+.scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  color: var(--silver);
+  font-size: 0.85rem;
+  text-align: center;
+  animation: bobDown 2s ease-in-out infinite;
+}
+
+.scroll-hint svg {
+  display: block;
+  margin: 0.3rem auto 0;
+}
+
+@keyframes bobDown {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ---- SECTION STYLES ---- */
+section {
+  padding: 6rem 2rem;
+}
+
+.section-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-label {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--teal);
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  max-width: 700px;
+  color: var(--charcoal-light);
+  line-height: 1.8;
+}
+
+/* ---- ALTERNATING BACKGROUNDS ---- */
+.bg-white { background: var(--white); }
+.bg-cream { background: var(--cream); }
+.bg-dark {
+  background: var(--charcoal);
+  color: var(--silver-light);
+}
+.bg-dark .section-text { color: var(--silver); }
+.bg-dark .section-title { color: var(--white); }
+.bg-purple {
+  background: linear-gradient(135deg, var(--purple-dark) 0%, var(--purple) 100%);
+  color: var(--white);
+}
+.bg-purple .section-label { color: var(--teal-light); }
+.bg-purple .section-text { color: rgba(255,255,255,0.85); }
+
+/* ---- THE KITCHEN TABLE ---- */
+.kitchen-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.kitchen-illustration {
+  background: linear-gradient(135deg, var(--purple) 0%, var(--teal-dark) 100%);
+  border-radius: 24px;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  position: relative;
+  overflow: hidden;
+}
+
+.kitchen-illustration::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 20px,
+    rgba(255,255,255,0.03) 20px,
+    rgba(255,255,255,0.03) 40px
+  );
+}
+
+.kitchen-scene {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.kitchen-emoji {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.kitchen-caption {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.3rem;
+  color: var(--white);
+  font-weight: 500;
+}
+
+.kitchen-subcaption {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.85);
+  margin-top: 0.5rem;
+}
+
+.kitchen-text .section-text {
+  margin-bottom: 1.5rem;
+}
+
+.kitchen-text .highlight-box {
+  background: linear-gradient(135deg, rgba(107,47,160,0.08), rgba(26,158,150,0.08));
+  border-left: 4px solid var(--teal);
+  border-radius: 0 12px 12px 0;
+  padding: 1.2rem 1.5rem;
+  font-style: italic;
+  color: var(--charcoal);
+  font-size: 1.05rem;
+}
+
+/* ---- MEET THE CREW ---- */
+.crew-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-top: 3rem;
+}
+
+.crew-card {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid transparent;
+}
+
+.crew-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+.crew-card.mary-card {
+  border-color: var(--purple-light);
+}
+
+.crew-card.lee-card {
+  border-color: var(--teal);
+}
+
+.crew-card.charlie-card {
+  border-color: var(--purple-light);
+  background: linear-gradient(135deg, var(--white) 0%, rgba(107,47,160,0.04) 100%);
+}
+
+.crew-card.pets-card {
+  border-color: var(--teal);
+  background: linear-gradient(135deg, var(--white) 0%, rgba(26,158,150,0.04) 100%);
+}
+
+.crew-card-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.crew-card-role {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--teal);
+  margin-bottom: 0.3rem;
+}
+
+.crew-card.mary-card .crew-card-role { color: var(--purple); }
+.crew-card.charlie-card .crew-card-role { color: var(--purple-glow); }
+
+.crew-card h3 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.crew-card p {
+  color: var(--charcoal-light);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.yin-yang-banner {
+  margin-top: 3rem;
+  background: linear-gradient(135deg, var(--purple) 0%, var(--teal-dark) 100%);
+  border-radius: 20px;
+  padding: 2.5rem 3rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  color: var(--white);
+}
+
+.yy-icon {
+  font-size: 3.5rem;
+  flex-shrink: 0;
+}
+
+.yy-text h3 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.yy-text p {
+  color: rgba(255,255,255,0.85);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* ---- MASCOT SECTION ---- */
+.mascot-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.mascot-image-wrapper {
+  background: var(--cream);
+  border-radius: 24px;
+  padding: 2rem;
+  text-align: center;
+  border: 3px solid var(--silver);
+  box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+}
+
+.mascot-image-wrapper img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.mascot-placeholder {
+  width: 100%;
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, rgba(107,47,160,0.1), rgba(26,158,150,0.1));
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+}
+
+.mascot-placeholder-text {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1rem !important;
+  color: var(--charcoal-light);
+  margin-top: 1rem;
+}
+
+.mascot-text .fun-fact {
+  margin-top: 1.5rem;
+  background: linear-gradient(135deg, rgba(107,47,160,0.06), rgba(26,158,150,0.06));
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid var(--silver);
+}
+
+.fun-fact-label {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--purple);
+  margin-bottom: 0.5rem;
+}
+
+/* ---- NAME ORIGIN ---- */
+.name-origin-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.name-quote-box {
+  background: linear-gradient(135deg, var(--purple-dark) 0%, var(--charcoal) 100%);
+  border-radius: 24px;
+  padding: 3rem;
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.name-quote-box::before {
+  content: '"';
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-size: 10rem;
+  font-family: 'Fredoka', sans-serif;
+  color: rgba(255,255,255,0.06);
+  line-height: 1;
+}
+
+.name-quote-box blockquote {
+  position: relative;
+  z-index: 2;
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.name-quote-box cite {
+  font-style: normal;
+  color: var(--teal-light);
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.95rem;
+}
+
+.name-text .origin-detail {
+  margin-top: 1.5rem;
+  padding: 1.2rem;
+  background: rgba(26, 158, 150, 0.08);
+  border-radius: 12px;
+  border-left: 4px solid var(--teal);
+}
+
+.origin-detail p {
+  font-size: 0.95rem;
+  color: var(--charcoal-light);
+}
+
+/* ---- APPS SECTION ---- */
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.app-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 2rem;
+  transition: transform 0.3s, background 0.3s;
+  cursor: default;
+}
+
+.app-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.12);
+}
+
+.app-card-emoji {
+  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.app-card h3 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.app-card p {
+  font-size: 0.9rem;
+  color: var(--silver);
+  line-height: 1.6;
+}
+
+.app-card .app-status {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+}
+
+.status-live {
+  background: rgba(26, 158, 150, 0.2);
+  color: var(--teal-light);
+}
+
+.status-proto {
+  background: rgba(155, 111, 199, 0.2);
+  color: var(--purple-light);
+}
+
+.status-spec {
+  background: rgba(196, 201, 210, 0.15);
+  color: var(--silver);
+}
+
+/* ---- PROCESS SECTION ---- */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.process-step {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  border: 2px solid var(--silver-light);
+  position: relative;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.process-step:hover {
+  transform: translateY(-4px);
+  border-color: var(--teal-light);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.06);
+}
+
+.process-number {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--purple) 0%, var(--teal) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.8rem;
+  line-height: 1;
+}
+
+.process-step h3 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.3rem;
+  color: var(--charcoal);
+  margin-bottom: 0.6rem;
+}
+
+.process-step p {
+  color: var(--charcoal-light);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* ---- FAQ SECTION ---- */
+.faq-list {
+  max-width: 780px;
+  margin: 3rem auto 0;
+}
+
+.faq-item {
+  background: var(--white);
+  border: 2px solid var(--silver-light);
+  border-radius: 16px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.faq-item[open] {
+  border-color: var(--teal-light);
+  box-shadow: 0 4px 20px rgba(20, 128, 120, 0.08);
+}
+
+.faq-item summary {
+  padding: 1.3rem 1.8rem;
+  cursor: pointer;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--charcoal);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  transition: color 0.2s;
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::marker { content: ''; }
+
+.faq-item summary::after {
+  content: '+';
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.8rem;
+  color: var(--purple);
+  font-weight: 400;
+  transition: transform 0.3s;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.faq-item summary:hover {
+  color: var(--purple);
+}
+
+.faq-item .faq-answer {
+  padding: 0 1.8rem 1.5rem;
+  color: var(--charcoal-light);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.faq-item .faq-answer a {
+  color: var(--teal-dark);
+  font-weight: 600;
+}
+
+/* ---- APP CARD LINK ---- */
+.app-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  border-radius: 16px;
+}
+
+.app-card-link .app-card {
+  cursor: pointer;
+  height: 100%;
+}
+
+.app-card-link:hover .app-card {
+  background: rgba(255,255,255,0.14);
+  transform: translateY(-4px);
+}
+
+.app-card-link:hover .status-live {
+  background: var(--teal);
+  color: var(--white);
+}
+
+/* ---- VALUES SECTION ---- */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.value-item {
+  text-align: center;
+  padding: 2rem;
+}
+
+.value-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.value-item h3 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--purple);
+}
+
+.value-item p {
+  color: var(--charcoal-light);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background: var(--charcoal);
+  color: var(--silver);
+  text-align: center;
+  padding: 3rem 2rem;
+  border-top: 3px solid var(--purple);
+}
+
+.footer-brand {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.8rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.footer-tagline {
+  font-family: 'Fredoka', sans-serif;
+  color: var(--teal-light);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.footer-glasses {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  color: var(--silver-dark);
+}
+
+.footer-copy a {
+  color: var(--teal-light);
+  text-decoration: none;
+}
+
+/* ---- CTA BANNER ---- */
+.cta-banner {
+  background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 100%);
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.cta-banner h2 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 2.5rem;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.cta-banner p {
+  color: rgba(255,255,255,0.85);
+  font-size: 1.15rem;
+  max-width: 500px;
+  margin: 0 auto 2rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: var(--white);
+  color: var(--teal-dark);
+  text-decoration: none;
+  border-radius: 50px;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 30px rgba(0,0,0,0.25);
+}
+
+/* ---- DIVIDERS ---- */
+.section-divider {
+  height: 4px;
+  background: linear-gradient(90deg, var(--purple), var(--teal), var(--silver));
+  border: none;
+}
+
+/* ---- SPARKLE ANIMATION ---- */
+.sparkle-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: var(--silver-light);
+  border-radius: 50%;
+  animation: sparkleAnim 1s ease-out forwards;
+}
+
+@keyframes sparkleAnim {
+  0% { opacity: 1; transform: scale(1) translate(0, 0); }
+  100% { opacity: 0; transform: scale(0) translate(var(--tx), var(--ty)); }
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 900px) {
+  .hero h1 { font-size: 3rem; }
+  .tagline { font-size: 1.2rem; }
+
+  .kitchen-table,
+  .mascot-layout,
+  .name-origin-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .crew-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .apps-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .yin-yang-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(45, 43, 55, 0.98);
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1rem;
+    border-bottom: 3px solid var(--teal);
+  }
+
+  .nav-links.open { display: flex; }
+
+  .hamburger { display: block; }
+}
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2.3rem; }
+  .section-title { font-size: 2rem; }
+  .hero-glasses { font-size: 3.5rem; }
+  .apps-grid { grid-template-columns: 1fr; }
+  section { padding: 4rem 1.5rem; }
+}
+
+/* ---- FADE IN ON SCROLL ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- REDUCED MOTION ---- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-glasses,
+  .glass-left,
+  .glass-right,
+  .scroll-hint,
+  .hero::before {
+    animation: none;
+  }
+
+  .hero-cta,
+  .cta-btn,
+  .crew-card,
+  .app-card {
+    transition: none;
+  }
+
+  .sparkle,
+  .clink-sparkle {
+    display: none;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ======== SKIP NAVIGATION ======== -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<!-- ======== NAVIGATION ======== -->
+<nav aria-label="Main navigation">
+  <a href="#" class="nav-brand">
+    <span class="clink-icon">&#127864;&#127864;</span>
+    Clink Creative
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#kitchen-table">Our Story</a></li>
+    <li><a href="#crew">The Crew</a></li>
+    <li><a href="#mascot">Cornilus</a></li>
+    <li><a href="#process">How We Work</a></li>
+    <li><a href="#apps">Our Apps</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ======== HERO ======== -->
+<main id="main-content">
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-glasses" role="button" tabindex="0" aria-label="Play clink sound effect">
+      <span class="glass-left">&#127864;</span>
+      <span class="glass-right">&#127864;</span>
+    </div>
+    <h1><span class="accent-purple">Clink</span> <span class="accent-teal">Creative</span></h1>
+    <p class="tagline">Small studio. Big heart. Loud clink.</p>
+    <p class="hero-subtitle">
+      We're a husband-and-wife app studio building tools for real people —
+      especially the neurodivergent, the overwhelmed, and the ones the big apps forgot about.
+    </p>
+    <a href="#kitchen-table" class="hero-cta">Come sit with us</a>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll to explore</span>
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M12 5v14M5 12l7 7 7-7"/>
+    </svg>
+  </div>
+</section>
+
+<hr class="section-divider" aria-hidden="true">
+
+<!-- ======== KITCHEN TABLE ======== -->
+<section class="bg-white" id="kitchen-table">
+  <div class="section-inner">
+    <div class="kitchen-table reveal">
+      <div class="kitchen-illustration">
+        <div class="kitchen-scene">
+          <div class="kitchen-emoji" aria-hidden="true">&#128187;&#9749;&#128218;</div>
+          <p class="kitchen-caption">Built at the Kitchen Table</p>
+          <p class="kitchen-subcaption">Laptops open, Lee's coffee brewing, dogs underfoot</p>
+        </div>
+      </div>
+      <div class="kitchen-text">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Every app starts the same way</h2>
+        <p class="section-text">
+          It's late. The dogs have claimed the couch. Mary's sketching out an idea in a notebook while Lee's next to her, headphones half-on, coffee in hand, already thinking about how to build it.
+        </p>
+        <p class="section-text" style="margin-top: 1rem;">
+          That's Clink Creative. No corner office, no venture capital, no standup meetings. Just two people who keep noticing the same thing: the apps that exist don't work for people like us. So we build our own — right here at the kitchen table.
+        </p>
+        <div class="highlight-box" style="margin-top: 1.5rem;">
+          We didn't start a studio because we had a business plan. We started because Mary said "why doesn't this exist?" one too many times, and Lee said "I mean... I could build that."
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" aria-hidden="true">
+
+<!-- ======== MEET THE CREW ======== -->
+<section class="bg-cream" id="crew">
+  <div class="section-inner">
+    <div class="reveal">
+      <span class="section-label">Meet the Crew</span>
+      <h2 class="section-title">The people behind the clink</h2>
+      <p class="section-text">We're a family that builds things together — sometimes on purpose, sometimes because one of us said "wouldn't it be cool if..." at dinner.</p>
+    </div>
+
+    <div class="crew-grid">
+      <!-- MARY -->
+      <div class="crew-card mary-card reveal">
+        <div class="crew-card-icon" aria-hidden="true">&#128156;</div>
+        <span class="crew-card-role">The Heart</span>
+        <h3>Mary</h3>
+        <p>
+          Middle school librarian by day, app visionary by night. Mary has ADHD, dyslexia, and anxiety — which means she knows exactly what it feels like when an app fails you. She's the one who spots every gap, every frustration, every "why does nobody fix this?" moment. Equal parts Disney nerd, union rebel rouser, and tattooed book lover. She's as comfortable in a dress as in jeans and a hoodie, and she will absolutely fight for the underdog.
+        </p>
+      </div>
+
+      <!-- LEE -->
+      <div class="crew-card lee-card reveal">
+        <div class="crew-card-icon" aria-hidden="true">&#129504;</div>
+        <span class="crew-card-role">The Brain</span>
+        <h3>Lee</h3>
+        <p>
+          AI specialist, team leader, and quiet genius who'd never call himself that. Lee manages and leads engineering teams during the day and moonlights as Clink Creative's code monkey. If Mary dreams it, Lee figures out how to make it real — usually while listening to impeccable music. He's the calm to her chaos, the architect to her ambition, and he has a knack for making impossibly complex things feel simple.
+        </p>
+      </div>
+
+      <!-- CHARLIE -->
+      <div class="crew-card charlie-card reveal">
+        <div class="crew-card-icon" aria-hidden="true">&#127922;</div>
+        <span class="crew-card-role">Chief Chaos Officer</span>
+        <h3>Charlie</h3>
+        <p>
+          At 18, Charlie's the one who keeps us honest. He's the reason half our apps exist — because when your family is neurodivergent, you learn fast that most tools aren't built for brains like yours. He's our toughest beta tester, our biggest source of inspiration, and the person most likely to discover a bug by doing something no one thought to try. His official title is Chief Chaos Officer, and he earns it daily.
+        </p>
+      </div>
+
+      <!-- DOGS -->
+      <div class="crew-card pets-card reveal">
+        <div class="crew-card-icon" aria-hidden="true">&#128062;</div>
+        <span class="crew-card-role">Studio Security &amp; Morale</span>
+        <h3>Mallory &amp; Leela</h3>
+        <p>
+          Named after strong fictional women — Mallory from <em>Archer</em> (sharp, bossy, takes no nonsense) and Leela from <em>Futurama</em> (fearless, one-eyed, will absolutely save the universe). Our dogs share their namesakes' energy. Mallory patrols for dropped snacks with military precision. Leela supervises all kitchen table sessions from the couch with maximum judgment. Together they provide crucial moral support and the occasional dramatic sigh when we work too late.
+        </p>
+      </div>
+    </div>
+
+    <!-- YIN-YANG BANNER -->
+    <div class="yin-yang-banner reveal">
+      <div class="yy-icon" aria-hidden="true">&#9775;&#65039;</div>
+      <div class="yy-text">
+        <h3>Heart &amp; Brain — The Yin and Yang of Clink Creative</h3>
+        <p>
+          Mary leads with empathy and lived experience — she feels the problems in her bones. Lee leads with logic and an architect's eye — he sees the solutions in the systems. She'll sketch a feature on a napkin at midnight; he'll have it running by morning. She pushes for "how does this feel?" and he answers with "here's how it works." Neither half is complete without the other. That tension — heart pulling one way, brain pulling the other — is where every Clink Creative app is born.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" aria-hidden="true">
+
+<!-- ======== CORNILUS THE MASCOT ======== -->
+<section class="bg-white" id="mascot">
+  <div class="section-inner">
+    <div class="mascot-layout reveal">
+      <div class="mascot-image-wrapper">
+        <!-- Cornilus artwork — replace src with your image file -->
+        <img id="cornilus-img" src="IMG_1523.png" alt="Cornilus the Dragon — Clink Creative's mascot, a grumpy-cozy green dragon with purple spikes and reading glasses, sitting in an armchair reading a book" onerror="this.style.display='none'; document.getElementById('cornilus-fallback').style.display='flex';">
+        <div id="cornilus-fallback" class="mascot-placeholder" style="display:none;">
+          &#128009;
+          <span class="mascot-placeholder-text">Cornilus lives here — add the image!</span>
+        </div>
+      </div>
+      <div class="mascot-text">
+        <span class="section-label">Studio Mascot</span>
+        <h2 class="section-title">Meet Cornilus</h2>
+        <p class="section-text">
+          Every studio needs a mascot, and ours is a grumpy, bespectacled, tea-drinking dragon named Cornilus. He sits in his oversized armchair with a knitted blanket, a stack of books, and absolutely no patience for interruptions.
+        </p>
+        <p class="section-text" style="margin-top: 1rem;">
+          Cornilus is a fusion of his creators. He has Mary's love of books, her reading glasses, and her "don't bother me, I'm focused" energy. He has Lee's quiet intellect, his calm-in-the-chaos demeanor, and his tendency to think deeply before acting. The purple spikes? That's Mary's bold side. The green scales? Lee's steady composure. The tiny flame on his head? The spark they share — the one that lights up every time one of them says, "I have an idea."
+        </p>
+        <div class="fun-fact">
+          <p class="fun-fact-label">Where you'll find him</p>
+          <p class="section-text" style="margin-top: 0.3rem;">Cornilus appears in every Clink Creative app — reading in Bookburrow, guarding documents in DocVault, taste-testing in Recipe Shelf, critiquing outfits in Atelier. Same dragon, different adventure. Always grumpy. Always cozy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" aria-hidden="true">
+
+<!-- ======== THE NAME ======== -->
+<section class="bg-cream" id="name">
+  <div class="section-inner">
+    <div class="name-origin-layout reveal">
+      <div class="name-text">
+        <span class="section-label">The Name</span>
+        <h2 class="section-title">Why "Clink"?</h2>
+        <p class="section-text">
+          The name comes from a podcast we love — <strong>The Thrilling Adventure Hour</strong>, specifically the "Beyond Belief" segment starring Frank and Sadie Doyle. They're a married couple who solve supernatural mysteries, bicker lovingly, and never go anywhere without a cocktail in hand. Every episode starts the same way: a clink of glasses.
+        </p>
+        <p class="section-text" style="margin-top: 1rem;">
+          Mary and Lee saw themselves in the Doyles instantly. A partnership built on love, banter, and the unshakable belief that you're better together. The clink isn't just a sound — it's a ritual. It means "we're in this together." It means "here's to the next adventure." It means "cheers to whatever ridiculous thing we're about to try."
+        </p>
+        <div class="origin-detail">
+          <p>If you know, you know. And if you don't — now you're in on it. That's kind of our thing: making stuff that feels like an inside joke with your favorite people.</p>
+        </div>
+      </div>
+      <div class="name-quote-box">
+        <blockquote>
+          "To us, darling. And to whatever supernatural nonsense is about to walk through that door."
+        </blockquote>
+        <cite>— The Doyles, probably<br>(The Thrilling Adventure Hour)</cite>
+        <div style="margin-top: 2rem; font-size: 4rem; text-align: center; opacity: 0.6;" aria-hidden="true">&#127864; &#10024; &#127864;</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" aria-hidden="true">
+
+<!-- ======== HOW WE WORK ======== -->
+<section class="bg-white" id="process">
+  <div class="section-inner">
+    <div class="reveal" style="text-align: center;">
+      <span class="section-label">How We Work</span>
+      <h2 class="section-title">From kitchen table to your screen</h2>
+      <p class="section-text" style="margin: 1rem auto 0;">Every app follows the same path. It isn't a process &mdash; it's just what happens when you build out of your own life.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="process-number">01</div>
+        <h3>Notice the gap</h3>
+        <p>Something doesn't work for us. We try the existing apps. We get frustrated. Eventually one of us says <em>"why doesn't this exist?"</em> out loud &mdash; and that's when an idea becomes a project.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-number">02</div>
+        <h3>Sketch it together</h3>
+        <p>Mary draws how it should <em>feel</em> &mdash; the warmth, the language, what a friendly version looks like. Lee figures out the bones &mdash; what it actually <em>does</em>. Cornilus supervises from his armchair.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-number">03</div>
+        <h3>Build small. Ship anyway.</h3>
+        <p>Most of our apps are a single HTML file. No frameworks. No backend. No "create an account." You open it in a browser, your data stays on your device, and it just works.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" aria-hidden="true">
+
+<!-- ======== OUR APPS ======== -->
+<section class="bg-dark" id="apps">
+  <div class="section-inner">
+    <div class="reveal">
+      <span class="section-label" style="color: var(--teal-light);">Our Apps</span>
+      <h2 class="section-title">What we're building</h2>
+      <p class="section-text">Twelve apps (and counting) — all designed for real humans with messy lives, busy brains, and zero patience for apps that don't get it.</p>
+    </div>
+
+    <div class="apps-grid">
+      <a href="https://bookburrow.netlify.app" target="_blank" rel="noopener noreferrer" class="app-card-link reveal" aria-label="Visit Bookburrow — opens in a new tab">
+        <div class="app-card">
+          <div class="app-card-emoji" aria-hidden="true">&#128218;</div>
+          <h3>Bookburrow &amp; Bound</h3>
+          <p>ADHD-friendly book tracking that actually works with your brain, not against it.</p>
+          <span class="app-status status-live">Live &middot; Visit &rarr;</span>
+        </div>
+      </a>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#128205;</div>
+        <h3>PlaceKeeper</h3>
+        <p>ADHD space mapping — because "where did I put that?" is a daily crisis.</p>
+        <span class="app-status status-proto">Prototype</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#127858;</div>
+        <h3>Recipe Shelf</h3>
+        <p>Your personal recipe database, minus the 8-paragraph life story before the ingredients.</p>
+        <span class="app-status status-proto">Prototype</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#128274;</div>
+        <h3>DocVault</h3>
+        <p>Encrypted document storage. Your stuff, locked down with AES-256-GCM.</p>
+        <span class="app-status status-proto">Prototype</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#128087;</div>
+        <h3>Atelier</h3>
+        <p>Outfit design for people who love fashion but can't draw. Style without the stress.</p>
+        <span class="app-status status-proto">Prototype</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#127912;</div>
+        <h3>Drawing App</h3>
+        <p>Progressive drawing education — learn to draw, one step at a time.</p>
+        <span class="app-status status-proto">Prototype</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#127922;</div>
+        <h3>SpinDecide</h3>
+        <p>Can't decide? Spin it. The ADHD decision paralysis killer.</p>
+        <span class="app-status status-spec">In Design</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#9994;</div>
+        <h3>Union Organizer</h3>
+        <p>A platform for union locals, built by someone who's been in the fight.</p>
+        <span class="app-status status-spec">In Design</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#128218;</div>
+        <h3>Library Manager</h3>
+        <p>A school library system that doesn't feel like it was built in 1997.</p>
+        <span class="app-status status-spec">In Design</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#128172;</div>
+        <h3>Word Realms</h3>
+        <p>ELA learning that actually engages kids instead of boring them to tears.</p>
+        <span class="app-status status-spec">In Design</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#128290;</div>
+        <h3>Math App</h3>
+        <p>Standards-based math learning. Because math doesn't have to feel impossible.</p>
+        <span class="app-status status-spec">In Design</span>
+      </div>
+
+      <div class="app-card reveal">
+        <div class="app-card-emoji" aria-hidden="true">&#128161;</div>
+        <h3>ADHD Productivity</h3>
+        <p>22 features designed for the way ADHD brains actually work. No shame. No guilt.</p>
+        <span class="app-status status-spec">In Design</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== VALUES ======== -->
+<section class="bg-cream">
+  <div class="section-inner">
+    <div class="reveal" style="text-align: center; margin-bottom: 1rem;">
+      <span class="section-label">What Drives Us</span>
+      <h2 class="section-title" style="max-width: 600px; margin: 0 auto;">Built for brains like ours</h2>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-item reveal">
+        <div class="value-icon" aria-hidden="true">&#129504;</div>
+        <h3>Neurodivergent First</h3>
+        <p>We don't "add accessibility later." Every app starts with the assumption that your brain works differently — because ours do too.</p>
+      </div>
+      <div class="value-item reveal">
+        <div class="value-icon" aria-hidden="true">&#128293;</div>
+        <h3>Passion Over Profit</h3>
+        <p>We build what we need, share what we make, and refuse to gatekeep good tools behind paywalls. Kitchen table energy, always.</p>
+      </div>
+      <div class="value-item reveal">
+        <div class="value-icon" aria-hidden="true">&#127864;</div>
+        <h3>Cheers to Trying</h3>
+        <p>Not everything we ship will be perfect. But everything we ship will be made with love, tested by a chaotic kid, and approved by two very opinionated dogs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== FAQ ======== -->
+<section class="bg-cream" id="faq" style="border-top: 1px solid var(--silver-light);">
+  <div class="section-inner">
+    <div class="reveal" style="text-align: center;">
+      <span class="section-label">Stuff People Ask</span>
+      <h2 class="section-title">Frequently asked</h2>
+      <p class="section-text" style="margin: 1rem auto 0;">The questions we get most often &mdash; answered the way we'd answer them at the kitchen table.</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary>Are your apps free?</summary>
+        <div class="faq-answer">
+          Mostly, yes. We build for ourselves first, and we don't believe in gatekeeping tools that help people manage their lives. If we ever charge for something, it'll be because the bills genuinely require it &mdash; and we'll tell you exactly why.
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>How do I actually use them?</summary>
+        <div class="faq-answer">
+          Each app lives on its own little corner of the internet. <a href="https://bookburrow.netlify.app" target="_blank" rel="noopener noreferrer">Bookburrow is live now</a> &mdash; just open it in your browser. No app store, no account required, no data sent anywhere. Your stuff stays on your device.
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Can I request a feature or suggest an app?</summary>
+        <div class="faq-answer">
+          Please do. Half our roadmap is just "things Mary mentioned at dinner." Email us at <a href="mailto:baysbabe99@gmail.com">baysbabe99@gmail.com</a> &mdash; we read everything, even if we can't always reply right away.
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Are you a "real" company?</summary>
+        <div class="faq-answer">
+          Define "real." We're two people, two dogs, and one teenager working from a kitchen table. We have a domain, a mascot, and very strong opinions. We are not, however, venture-backed &mdash; and that's by design. Clink Creative will never be the kind of company that needs a quarterly growth target.
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Why single-file HTML? Isn't that&hellip; old-school?</summary>
+        <div class="faq-answer">
+          It's deliberate. One file means no build step, no sign-up, no servers, no telemetry, and no surprise bills when an app stops paying for itself. Open it once and it works forever &mdash; even offline, even when we're gone. We think the web could use more of that.
+        </div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>Can I support what you're doing?</summary>
+        <div class="faq-answer">
+          The best support is using the apps and telling someone they helped. If you want to do more &mdash; share them with a friend whose brain works like yours, or just send us an email saying hi. That's plenty.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CTA ======== -->
+<section class="cta-banner">
+  <div class="section-inner reveal" style="text-align: center;">
+    <h2>Raise a glass &#127864;</h2>
+    <p>We're just getting started. Follow along, try our apps, or just say hi — we love meeting people who get it.</p>
+    <a href="mailto:baysbabe99@gmail.com" class="cta-btn">Say hello</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ======== FOOTER ======== -->
+<footer>
+  <div class="footer-glasses" aria-hidden="true">&#127864; &#10024; &#127864;</div>
+  <div class="footer-brand">Clink Creative</div>
+  <div class="footer-tagline">Small studio. Big heart. Loud clink.</div>
+  <p class="footer-copy" style="margin-top: 1.5rem;">
+    &copy; 2026 Clink Creative &middot; <a href="https://clinkcreative.studio">clinkcreative.studio</a>
+    <br>Built at the kitchen table with love, coffee, and dog supervision.
+  </p>
+</footer>
+
+<!-- ======== SCRIPTS ======== -->
+<script>
+// Mobile nav toggle
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded', isOpen);
+});
+
+// Close mobile nav on link click
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// Scroll reveal animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Clink sparkle effect on hero glasses
+const heroGlasses = document.querySelector('.hero-glasses');
+if (heroGlasses) {
+  setInterval(() => {
+    const sparkle = document.createElement('span');
+    sparkle.className = 'sparkle';
+    const angle = Math.random() * Math.PI * 2;
+    const dist = 30 + Math.random() * 40;
+    sparkle.style.setProperty('--tx', Math.cos(angle) * dist + 'px');
+    sparkle.style.setProperty('--ty', Math.sin(angle) * dist + 'px');
+    sparkle.style.left = '50%';
+    sparkle.style.top = '50%';
+    heroGlasses.style.position = 'relative';
+    heroGlasses.appendChild(sparkle);
+    setTimeout(() => sparkle.remove(), 1000);
+  }, 300);
+}
+
+// Smooth scroll for nav links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// ---- CLINK SOUND EFFECT ----
+// Synthesized glass clink using Web Audio API
+function playClink() {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+
+    // High sparkly ping — the initial glass contact
+    const osc1 = ctx.createOscillator();
+    const gain1 = ctx.createGain();
+    osc1.type = 'sine';
+    osc1.frequency.setValueAtTime(2400, ctx.currentTime);
+    osc1.frequency.exponentialRampToValueAtTime(1800, ctx.currentTime + 0.15);
+    gain1.gain.setValueAtTime(0.3, ctx.currentTime);
+    gain1.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.4);
+    osc1.connect(gain1).connect(ctx.destination);
+    osc1.start(ctx.currentTime);
+    osc1.stop(ctx.currentTime + 0.4);
+
+    // Second harmonic — the ring
+    const osc2 = ctx.createOscillator();
+    const gain2 = ctx.createGain();
+    osc2.type = 'sine';
+    osc2.frequency.setValueAtTime(3800, ctx.currentTime + 0.02);
+    osc2.frequency.exponentialRampToValueAtTime(2800, ctx.currentTime + 0.2);
+    gain2.gain.setValueAtTime(0.15, ctx.currentTime + 0.02);
+    gain2.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.35);
+    osc2.connect(gain2).connect(ctx.destination);
+    osc2.start(ctx.currentTime + 0.02);
+    osc2.stop(ctx.currentTime + 0.35);
+
+    // Soft low body — the glass resonance
+    const osc3 = ctx.createOscillator();
+    const gain3 = ctx.createGain();
+    osc3.type = 'sine';
+    osc3.frequency.setValueAtTime(800, ctx.currentTime);
+    gain3.gain.setValueAtTime(0.1, ctx.currentTime);
+    gain3.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.5);
+    osc3.connect(gain3).connect(ctx.destination);
+    osc3.start(ctx.currentTime);
+    osc3.stop(ctx.currentTime + 0.5);
+
+    // Clean up
+    setTimeout(() => ctx.close(), 600);
+  } catch(e) {
+    // Audio not supported — fail silently
+  }
+}
+
+// Play clink on hero glass click or keyboard activation
+const heroGlassesEl = document.querySelector('.hero-glasses');
+heroGlassesEl.addEventListener('click', playClink);
+heroGlassesEl.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault();
+    playClink();
+  }
+});
+
+// Play clink on nav brand click
+document.querySelector('.nav-brand').addEventListener('click', (e) => {
+  playClink();
+});
+
+// Play clink once on first page load after user interaction
+let hasPlayedIntro = false;
+document.addEventListener('click', () => {
+  if (!hasPlayedIntro) {
+    hasPlayedIntro = true;
+    setTimeout(playClink, 200);
+  }
+}, { once: true });
+</script>
+
+</body>
+</html>

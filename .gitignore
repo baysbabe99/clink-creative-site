@@ -1,0 +1,8 @@
+# Local-only files (not part of the deployed site)
+clink-creative-deploy.zip
+cartoon-portrait-philosophy.md
+mary-avatar.png
+mary-avatar.svg
+deploy.sh
+.DS_Store
+*.log
